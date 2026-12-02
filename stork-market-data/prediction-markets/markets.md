@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # markets
 
 The market is the most granular entity in the schema; every other table references it. Use this table to look up metadata for each prediction market: the event or series a market belongs to (when applicable), the market's URL on the venue, and the full description text including edge cases and resolution criteria.

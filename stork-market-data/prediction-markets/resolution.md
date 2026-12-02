@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # resolution
 
 Market resolution information for prediction markets. A row is published once the market has been settled, capturing when and how it was resolved, the source consulted, the resolved outcome, and the payout that applies. Use this dataset to attribute settled trades to their final outcomes and to audit resolution timelines and sources.

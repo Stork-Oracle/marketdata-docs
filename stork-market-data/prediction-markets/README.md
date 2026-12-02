@@ -107,13 +107,11 @@ df = load("2026-10-27", "trade")
 
 ## Datasets
 
-| Dataset                                         | API name              | Description                                      | Download API  |
-| ----------------------------------------------- | --------------------- | ------------------------------------------------ | ------------- |
-| [incremental\_book\_l2](incremental_book_l2.md) | `incremental_book_l2` | Full-depth incremental order book updates        | Available     |
-| [bbo](bbo.md)                                   | `bbo`                 | Best bid and offer                               | Available     |
-| [trades](trades.md)                             | `trade`               | Individual trades                                | Available     |
-| [markets](markets.md)                           |                       | Market metadata; every other table references it | Not available |
-| [resolution](resolution.md)                     |                       | How and when markets settled                     | Not available |
+| Dataset                                         | API name              | Description                               |
+| ----------------------------------------------- | --------------------- | ----------------------------------------- |
+| [incremental\_book\_l2](incremental_book_l2.md) | `incremental_book_l2` | Full-depth incremental order book updates |
+| [bbo](bbo.md)                                   | `bbo`                 | Best bid and offer                        |
+| [trades](trades.md)                             | `trade`               | Individual trades                         |
 
 ## Kalshi conventions
 
