@@ -2,6 +2,10 @@
 
 Tick-level order book snapshots reconstructed from exchanges' real-time WebSocket order book L2 data feeds. Each row represents the top 5 levels from each side of the limit order book and was recorded every time any of the tracked top 5 bid/ask levels changed. Crossed levels are removed during reconstruction (any bid price ≥ ask price is discarded).
 
+{% hint style="info" %}
+This dataset is not delivered through the download API, which serves `incremental_book_l2`, `bbo` and `trade`. See [Prediction Markets](README.md#datasets).
+{% endhint %}
+
 ## Schema
 
 | Column                                                                                                                                        | Description                                                                                                                                                                                                                                                                                                                                |

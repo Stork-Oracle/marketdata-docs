@@ -2,6 +2,10 @@
 
 Market resolution information for prediction markets. A row is published once the market has been settled, capturing when and how it was resolved, the source consulted, the resolved outcome, and the payout that applies. Use this dataset to attribute settled trades to their final outcomes and to audit resolution timelines and sources.
 
+{% hint style="info" %}
+This dataset is not delivered through the download API, which serves `incremental_book_l2`, `bbo` and `trade`. See [Prediction Markets](README.md#datasets).
+{% endhint %}
+
 ## Schema
 
 | Column                 | Description                                                                                                                                                                                                           |
