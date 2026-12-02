@@ -113,8 +113,6 @@ df = load("2026-10-27", "trade")
 | [bbo](bbo.md)                                   | `bbo`                 | Best bid and offer                               | Available     |
 | [trades](trades.md)                             | `trade`               | Individual trades                                | Available     |
 | [markets](markets.md)                           |                       | Market metadata; every other table references it | Not available |
-| [book\_snapshot\_10](book_snapshot_10.md)       |                       | Top 10 levels per side                           | Not available |
-| [book\_snapshot\_5](book_snapshot_5.md)         |                       | Top 5 levels per side                            | Not available |
 | [resolution](resolution.md)                     |                       | How and when markets settled                     | Not available |
 
 ## Kalshi conventions

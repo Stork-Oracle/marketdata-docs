@@ -1,3 +1,7 @@
+---
+hidden: true
+---
+
 # book\_snapshot\_10
 
 Tick-level order book snapshots reconstructed from exchanges' real-time WebSocket order book L2 data feeds. Each row represents the top 10 levels from each side of the limit order book and was recorded every time any of the tracked top 10 bid/ask levels changed. Crossed levels are removed during reconstruction (any bid price ≥ ask price is discarded).
