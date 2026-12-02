@@ -1,6 +1,14 @@
+---
+hidden: true
+---
+
 # markets
 
 The market is the most granular entity in the schema; every other table references it. Use this table to look up metadata for each prediction market: the event or series a market belongs to (when applicable), the market's URL on the venue, and the full description text including edge cases and resolution criteria.
+
+{% hint style="info" %}
+This dataset is not delivered through the download API, which serves `incremental_book_l2`, `bbo` and `trade`. See [Prediction Markets](README.md#datasets).
+{% endhint %}
 
 ## Schema
 

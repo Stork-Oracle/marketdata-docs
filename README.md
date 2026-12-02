@@ -4,15 +4,14 @@ Stork provides normalized, tick-level market data collected from exchanges' real
 
 ## Data products
 
-* [**Prediction Markets**](stork-market-data/prediction-markets/): market metadata, order books, trades, resolutions, and on-chain datasets.
+* [**Prediction Markets**](stork-market-data/prediction-markets/): order book updates, best bid and offer, and trades for Kalshi markets.
 
 ## Delivery at a glance
 
-| Mode       | Format                    | Transport                                               | Availability |
-| ---------- | ------------------------- | ------------------------------------------------------- | ------------ |
-| Historical | Compressed CSV flat files | S3-compatible endpoint; delivery to prefered data sinks | Available    |
+| Mode       | Format                                                             | Transport                                                  | Availability |
+| ---------- | ------------------------------------------------------------------ | ---------------------------------------------------------- | ------------ |
+| Historical | Parquet flat files: one file per market, per UTC day, per dataset  | HTTPS download API; download center in the Stork dashboard | Available    |
 
-
+See [Prediction Markets](stork-market-data/prediction-markets/) for the file format and the download API.
 
 Additional delivery options are available with Stork’s Enterprise Plan. Contact [sales@stork.network](mailto:sales@stork.network) to learn more.
-
