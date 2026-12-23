@@ -38,6 +38,16 @@ Files are [Apache Parquet](https://parquet.apache.org/), compressed with Zstanda
 
 Files are downloaded over HTTPS, either from the download center in the [Stork dashboard](https://marketdata.stork.network/dashboard) or with the download API below. Additional delivery options are available on request.
 
+### Free samples
+
+You can try the data before you subscribe. With a free Stork account, open the download center in the [Stork dashboard](https://marketdata.stork.network/dashboard/downloads), search for any Kalshi market and download its files for the sample day.
+
+* **Sample day:** the first of the current month (UTC). Until that day is published, the sample is the first of the previous month.
+* **Files:** the same files subscribers get, in every dataset the market has for that day. A market that has no files for the sample day has no sample; the download center suggests some that do.
+* **Limit:** 10 files per account per UTC day.
+
+Samples are available in the download center only. The download API and all other days need an active subscription.
+
 ### Authentication
 
 Every API request carries an API key, created in the dashboard under **API keys**, and needs an active subscription:

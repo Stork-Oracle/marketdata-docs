@@ -14,4 +14,6 @@ Stork provides normalized, tick-level market data collected from exchanges' real
 
 See [Prediction Markets](stork-market-data/prediction-markets/) for the file format and the download API.
 
+You can download [free samples](stork-market-data/prediction-markets/#free-samples) before you subscribe.
+
 Additional delivery options are available with Stork’s Enterprise Plan. Contact [sales@stork.network](mailto:sales@stork.network) to learn more.
